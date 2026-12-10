@@ -8,6 +8,9 @@
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![RDP](https://img.shields.io/badge/Remote_Desktop-2E7D32?style=for-the-badge)
 
+
+[![GitHub stars](https://img.shields.io/github/stars/SujanPurkait/myRDP?style=for-the-badge&logo=github)](https://github.com/SujanPurkait/myRDP/stargazers) [![GitHub forks](https://img.shields.io/github/forks/SujanPurkait/myRDP?style=for-the-badge&logo=github)](https://github.com/SujanPurkait/myRDP/fork)
+
 </div>
 
 ---
@@ -41,7 +44,18 @@ myRDP/
 └── README.md
 ```
 
+---
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome!
+Feel free to check the [issues page](https://github.com/SujanPurkait/myRDP/issues) or open a pull request.
+
+## ⭐ Support
+
+If this project helped you, consider giving it a star ⭐ — it helps others discover it and motivates further development.
+
 ## 👨‍💻 Author
 
 **Sujan Purkait** — IT Engineer, Diamond Harbour, India
-📧 sujanpurkait@yahoo.com · 🌐 [github.com/SujanPurkait](https://github.com/SujanPurkait)
+📧 sujanpurkait@yahoo.com · 🌐 [sujanpurkait.github.io](https://sujanpurkait.github.io/) · 💻 [github.com/SujanPurkait](https://github.com/SujanPurkait)
